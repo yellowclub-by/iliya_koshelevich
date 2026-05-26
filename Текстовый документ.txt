@@ -1,0 +1,13 @@
+import asyncio
+from aiogram import Bot,Dispatcher,types
+token="8200600603:AAECEEp9I0zlhfr5KxWDiRnoo10bZClPQj4"
+bot = Bot(token=token)
+dp=Dispatcher()
+@dp.message()
+async def echo(message:types.Message):
+    await message.answer("https://t.me/gymn30")
+
+async def main():
+    print('бот запущен')
+    await dp.start_polling(bot)
+asyncio.run(main())
